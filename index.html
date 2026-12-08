@@ -242,7 +242,8 @@
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
                         <div class="md:col-span-8">
-                            <input type="file" id="scanDocInput" accept="image/*" capture="environment" class="w-full text-xs text-slate-700 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-2 file:border-slate-900 file:text-xs file:font-bold file:bg-white file:text-slate-900 hover:file:bg-slate-100 cursor-pointer border-2 border-slate-900 rounded-xl bg-white p-1">
+                            <!-- ไม่ใส่ capture="environment" เพื่อให้เลือกได้ทั้งถ่ายรูปใหม่และแนบรูปจากแกลเลอรี (ใส่ capture จะบังคับเปิดกล้องอย่างเดียวบนมือถือส่วนใหญ่) -->
+                            <input type="file" id="scanDocInput" accept="image/*" class="w-full text-xs text-slate-700 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-2 file:border-slate-900 file:text-xs file:font-bold file:bg-white file:text-slate-900 hover:file:bg-slate-100 cursor-pointer border-2 border-slate-900 rounded-xl bg-white p-1">
                         </div>
                         <div class="md:col-span-4">
                             <button onclick="scanDocumentWithAI()" id="scanBtn" class="btn-pop w-full brand-yellow text-slate-900 border-2 border-slate-900 font-bold text-sm py-2 px-4 rounded-xl cursor-pointer hover:bg-amber-400 transition shadow-[2px_2px_0px_0px_rgba(30,41,59,1)]">🔍 เริ่มสแกนรูปภาพ</button>
